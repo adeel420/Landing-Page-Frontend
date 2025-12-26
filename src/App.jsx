@@ -46,7 +46,7 @@ function App() {
             </div>
 
             {/* Buttons */}
-            <div className="mt-12 md:mt-6 flex flex-row justify-center lg:justify-center gap-3 sm:gap-4">
+            <div className="mt-12 md:mt-6 flex flex-row justify-center md:justify-start md:ml-6 gap-3 sm:gap-4">
               <button className="flex items-center justify-center bg-[#81d742] text-sm sm:text-[15px] font-semibold px-6 sm:px-8 py-3 sm:py-4 rounded-full gap-2">
                 <FaPhoneAlt /> Call Now
               </button>
